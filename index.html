@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriel & Beatriz · 17 de julho de 2027</title>
+<meta name="description" content="Convite de casamento de Gabriel & Beatriz. 17 de julho de 2027, às 16h.">
+<meta name="theme-color" content="#70469A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Abertura do convite -->
+<div class="intro" id="intro" role="dialog" aria-label="Convite de casamento">
+  <div class="intro__card">
+    <img class="intro__sprig intro__sprig--l" src="img/lavanda-ramo.svg" alt="" aria-hidden="true">
+    <img class="intro__sprig intro__sprig--r" src="img/lavanda-ramo.svg" alt="" aria-hidden="true">
+    <p class="eyebrow">Você recebeu um convite</p>
+    <p class="intro__names">Gabriel <span>&</span> Beatriz</p>
+    <img class="intro__divider" src="img/divisor.svg" alt="" aria-hidden="true">
+    <p class="intro__date">17 de julho de 2027</p>
+    <button class="seal" id="openInvite" aria-label="Abrir o convite"><span>G&B</span></button>
+    <p class="intro__hint">Toque no selo para abrir</p>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <a href="#capa" class="nav__brand">G <span>&</span> B</a>
+  <nav>
+    <a href="#contagem">Contagem</a>
+    <a href="#historia">Nossa História</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#presenca">Presença</a>
+  </nav>
+</header>
+
+<!-- 1. CAPA -->
+<section class="cover" id="capa">
+  <div class="cover__bg"><img src="img/beijo.jpg" alt="Gabriel e Beatriz se beijando diante da cachoeira" onerror="this.remove()"></div>
+  <div class="cover__veil"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <img class="cover__sprig cover__sprig--l" src="img/lavanda.svg" alt="" aria-hidden="true">
+  <img class="cover__sprig cover__sprig--r" src="img/lavanda.svg" alt="" aria-hidden="true">
+
+  <div class="cover__content">
+    <p class="eyebrow cover__eyebrow">Vamos nos casar</p>
+    <h1 class="names" aria-label="Gabriel e Beatriz">
+      <span class="names__a">Gabriel</span>
+      <span class="names__amp">&</span>
+      <span class="names__b">Beatriz</span>
+    </h1>
+    <p class="cover__date">17 . 07 . 2027</p>
+    <p class="cover__type"><span id="typed"></span><i class="caret"></i></p>
+    <a href="#contagem" class="btn btn--light" data-scroll>Descubra nossa história</a>
+  </div>
+  <div class="cover__scroll" aria-hidden="true"><span></span></div>
+</section>
+
+<!-- 2. CONTAGEM -->
+<section class="count" id="contagem">
+  <img class="deco deco--tl" src="img/lavanda-ramo.svg" alt="" aria-hidden="true">
+  <img class="deco deco--br" src="img/lavanda-ramo.svg" alt="" aria-hidden="true">
+  <div class="wrap reveal">
+    <p class="eyebrow">17 de julho de 2027 · 16h</p>
+    <h2 class="title">Está chegando o nosso grande dia!</h2>
+    <div class="divider"><img src="img/divisor.svg" alt="" aria-hidden="true"></div>
+    <p class="lead">Cada segundo nos aproxima de um dos momentos mais especiais das nossas vidas.</p>
+
+    <div class="count__grid" id="countGrid">
+      <div class="card"><b data-unit="d">000</b><span>Dias</span></div>
+      <div class="card"><b data-unit="h">00</b><span>Horas</span></div>
+      <div class="card"><b data-unit="m">00</b><span>Minutos</span></div>
+      <div class="card"><b data-unit="s">00</b><span>Segundos</span></div>
+    </div>
+
+    <div class="count__done" id="countDone" hidden>
+      <h3>CHEGOU O GRANDE DIA!</h3>
+      <p>Hoje começa o nosso para sempre.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3. HISTÓRIA -->
+<section class="story" id="historia">
+  <div class="wrap reveal">
+    <p class="eyebrow">Nossa história</p>
+    <h2 class="title">Uma história escrita pelo amor.</h2>
+    <div class="divider"><img src="img/divisor.svg" alt="" aria-hidden="true"></div>
+    <p class="lead lead--serif">Entre trilhas, cachoeiras e silêncios que diziam tudo, dois caminhos se encontraram para nunca mais se separar. Cada capítulo foi escrito com paciência, riso e a certeza de que o amor, quando é verdadeiro, floresce em qualquer lugar.</p>
+  </div>
+
+  <!-- Marcos editáveis: altere título, data e texto de cada item -->
+  <ol class="timeline">
+    <li class="tl reveal">
+      <div class="tl__dot"></div>
+      <div class="tl__card">
+        <time>Data a definir</time>
+        <h3>O dia em que nos conhecemos</h3>
+        <p>Um olhar, um sorriso e a sensação de que algo especial estava começando. Escreva aqui como tudo começou.</p>
+      </div>
+    </li>
+    <li class="tl reveal">
+      <div class="tl__dot"></div>
+      <div class="tl__card">
+        <time>Data a definir</time>
+        <h3>O primeiro encontro</h3>
+        <p>Conversas que não queriam acabar e o tempo que passou sem ninguém perceber. Conte aqui os detalhes desse dia.</p>
+      </div>
+    </li>
+    <li class="tl reveal">
+      <div class="tl__dot"></div>
+      <div class="tl__card">
+        <time>Data a definir</time>
+        <h3>O início do namoro</h3>
+        <p>Foi quando decidimos caminhar lado a lado. Inclua aqui a data e o momento do pedido de namoro.</p>
+      </div>
+    </li>
+    <li class="tl reveal">
+      <div class="tl__dot"></div>
+      <div class="tl__card">
+        <time>Ao longo dos anos</time>
+        <h3>Os momentos inesquecíveis</h3>
+        <p>Viagens, aventuras, conquistas e cada pequena alegria que fortaleceu o nosso amor.</p>
+      </div>
+    </li>
+    <li class="tl reveal">
+      <div class="tl__dot"></div>
+      <div class="tl__card">
+        <time>Data a definir</time>
+        <h3>O pedido de casamento</h3>
+        <p>O "sim" mais bonito das nossas vidas. Descreva aqui como foi esse momento.</p>
+      </div>
+    </li>
+    <li class="tl tl--final reveal">
+      <div class="tl__dot"></div>
+      <div class="tl__card">
+        <time>17 de julho de 2027 · 16h</time>
+        <h3>O grande dia</h3>
+        <p>O começo oficial de uma vida inteira juntos. Venha celebrar conosco.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<!-- 4. GALERIA -->
+<section class="gallery" id="galeria">
+  <div class="wrap reveal">
+    <p class="eyebrow">Galeria</p>
+    <h2 class="title">Instantes que guardamos no coração</h2>
+    <div class="divider"><img src="img/divisor.svg" alt="" aria-hidden="true"></div>
+  </div>
+
+  <div class="gallery__grid">
+    <figure class="ph ph--main reveal" data-full="img/beijo.jpg">
+      <div class="ph__frame"><img data-parallax src="img/beijo.jpg" alt="O beijo diante da cachoeira" loading="lazy" style="object-position:50% 65%" onerror="this.remove()"></div>
+      <figcaption>O beijo</figcaption>
+    </figure>
+    <figure class="ph ph--side reveal" data-full="img/maos-dadas.jpg">
+      <div class="ph__frame"><img data-parallax src="img/maos-dadas.jpg" alt="Gabriel e Beatriz sorrindo de mãos dadas" loading="lazy" style="object-position:50% 30%" onerror="this.remove()"></div>
+      <figcaption>De mãos dadas</figcaption>
+    </figure>
+    <figure class="ph ph--wide reveal" data-full="img/cachoeira.jpg">
+      <div class="ph__frame"><img data-parallax src="img/cachoeira.jpg" alt="Panorâmica da cachoeira com o casal ao centro" loading="lazy" style="object-position:50% 58%" onerror="this.remove()"></div>
+      <figcaption>Nosso cenário</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- PRESENÇA -->
+<section class="rsvp" id="presenca">
+  <div class="wrap wrap--narrow reveal">
+    <p class="eyebrow">Confirmação</p>
+    <h2 class="title">Confirme sua presença</h2>
+    <div class="divider"><img src="img/divisor.svg" alt="" aria-hidden="true"></div>
+    <p class="lead">Sua presença tornará esse dia ainda mais especial. Preencha abaixo e envie sua resposta pelo WhatsApp.</p>
+
+    <form class="form" id="rsvpForm" novalidate>
+      <label class="field">
+        <span>Nome completo</span>
+        <input type="text" name="nome" id="nome" autocomplete="name" required placeholder="Seu nome">
+        <em class="err" data-for="nome">Informe seu nome.</em>
+      </label>
+
+      <fieldset class="field choice">
+        <legend>Você poderá comparecer?</legend>
+        <label><input type="radio" name="presenca" value="sim" required><span>Sim, estarei lá</span></label>
+        <label><input type="radio" name="presenca" value="nao"><span>Infelizmente não poderei</span></label>
+        <em class="err" data-for="presenca">Escolha uma opção.</em>
+      </fieldset>
+
+      <label class="field">
+        <span>Mensagem para os noivos <small>(opcional)</small></span>
+        <textarea name="mensagem" id="mensagem" rows="4" placeholder="Deixe um recado carinhoso"></textarea>
+      </label>
+
+      <button type="submit" class="btn">Confirmar</button>
+    </form>
+
+    <div class="sent" id="sent" hidden>
+      <div class="sent__icon">✓</div>
+      <h3>Tudo pronto!</h3>
+      <p>Agora é só enviar sua confirmação para Gabriel & Beatriz pelo WhatsApp.</p>
+      <a class="btn btn--wa" id="waBtn" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.5A9.93 9.93 0 1 0 12.04 2Zm5.8 14.1c-.25.7-1.45 1.35-2 1.4-.52.05-1 .25-3.4-.7-2.9-1.15-4.75-4.1-4.9-4.3-.15-.2-1.15-1.55-1.15-2.95s.72-2.1 1-2.4c.25-.28.55-.35.75-.35h.55c.18 0 .42-.07.65.5.25.6.85 2.05.92 2.2.08.15.12.32.02.5-.1.2-.15.32-.3.5l-.45.5c-.15.15-.3.3-.13.6.18.3.78 1.28 1.68 2.08 1.15 1.02 2.12 1.35 2.42 1.5.3.15.48.12.65-.07.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15l2 .95c.28.13.46.2.53.32.07.12.07.7-.18 1.4Z"/></svg>
+        Enviar pelo WhatsApp
+      </a>
+      <button type="button" class="link" id="editBtn">Editar resposta</button>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <img class="footer__sprig" src="img/lavanda.svg" alt="" aria-hidden="true">
+  <p class="script">Gabriel & Beatriz</p>
+  <p class="footer__date">17 . 07 . 2027 · 16h (horário de Brasília)</p>
+  <p class="footer__q">“O amor não se vê com os olhos, mas com o coração.”</p>
+</footer>
+
+<!-- Visualização ampliada -->
+<div class="lightbox" id="lightbox" hidden aria-modal="true" role="dialog" aria-label="Foto ampliada">
+  <button class="lightbox__close" aria-label="Fechar">×</button>
+  <img alt="">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
