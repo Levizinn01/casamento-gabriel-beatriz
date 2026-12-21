@@ -222,38 +222,6 @@ body.opened .cover__scroll{animation:fadeIn 1s 8s forwards}
 .count__done h3{font-family:var(--serif);font-weight:400;color:var(--purple);font-size:clamp(1.7rem,5vw,2.8rem);letter-spacing:.14em}
 .count__done p{font-family:var(--script);font-size:clamp(1.8rem,5vw,2.6rem);color:var(--purple)}
 
-/* ═════════ 3. HISTÓRIA ═════════ */
-.story{padding:clamp(5rem,11vw,9rem) 0 clamp(4rem,8vw,6rem);background:
-  radial-gradient(40% 25% at 0% 20%,rgba(200,182,226,.25),transparent 70%),
-  radial-gradient(35% 25% at 100% 70%,rgba(135,151,123,.13),transparent 70%),#fff}
-.story__intro{font-family:var(--serif);font-size:clamp(1.2rem,2.5vw,1.45rem);line-height:1.75;color:var(--ink)}
-
-.timeline{list-style:none;position:relative;max-width:980px;margin:clamp(3.5rem,7vw,5.5rem) auto 0;padding:0 24px}
-.timeline__line{position:absolute;left:50%;top:0;bottom:0;width:1px;translate:-50% 0;background:linear-gradient(180deg,transparent,rgba(135,151,123,.45) 6%,rgba(135,151,123,.45) 94%,transparent)}
-.timeline__line span{position:absolute;inset:0 0 auto;height:100%;transform-origin:top;transform:scaleY(0);background:linear-gradient(180deg,var(--lav),var(--purple));width:2px;left:-.5px}
-.tl{position:relative;display:flex;margin-bottom:clamp(2.2rem,4vw,3.4rem)}
-.tl:last-child{margin-bottom:0}
-.tl:nth-child(even){padding-right:calc(50% + 52px)}
-.tl:nth-child(odd){padding-left:calc(50% + 52px)}
-.tl__icon{position:absolute;left:50%;top:1.2rem;width:54px;height:54px;translate:-50% 0;border-radius:50%;background:#fff;border:1px solid var(--lav);display:grid;place-items:center;z-index:2;box-shadow:0 0 0 8px #fff,var(--shadow-sm);transition:transform .7s var(--ease) .2s,background .5s}
-.tl__icon svg{width:24px;height:24px;fill:none;stroke:var(--purple);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
-.tl.reveal .tl__icon{transform:scale(0) rotate(-90deg)}
-.tl.reveal.in .tl__icon{transform:none}
-.tl:hover .tl__icon{background:var(--lav-100)}
-.tl__card{position:relative;width:100%;padding:1.9rem 2rem 1.8rem;border-radius:var(--radius);background:#fff;border:1px solid rgba(200,182,226,.5);box-shadow:var(--shadow);text-align:left;transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
-.tl__card::before{content:"";position:absolute;top:2.35rem;width:14px;height:14px;background:#fff;border:1px solid rgba(200,182,226,.5);rotate:45deg}
-.tl:nth-child(even) .tl__card::before{right:-8px;border-left:0;border-bottom:0}
-.tl:nth-child(odd) .tl__card::before{left:-8px;border-right:0;border-top:0}
-.tl__card:hover{transform:translateY(-6px);box-shadow:0 34px 70px -32px rgba(79,47,112,.55)}
-.tl time{font-size:.66rem;font-weight:400;letter-spacing:.32em;text-transform:uppercase;color:var(--sage)}
-.tl h3{font-family:var(--serif);font-weight:500;font-size:clamp(1.45rem,2.6vw,1.75rem);line-height:1.2;color:var(--purple);margin:.35rem 0 .55rem}
-.tl p{font-size:.95rem;color:var(--muted)}
-.tl--final .tl__card{background:linear-gradient(150deg,#fff 0%,var(--lav-100) 50%,var(--lav-200) 100%);border-color:rgba(185,154,91,.45)}
-.tl--final .tl__card::before{background:#fff;border-color:rgba(185,154,91,.45)}
-.tl--final .tl__icon{background:var(--purple);border-color:var(--purple)}
-.tl--final .tl__icon svg{stroke:#fff}
-.tl--final h3{font-family:var(--script);font-weight:400;font-size:clamp(2.2rem,4vw,2.8rem)}
-
 /* ═════════ CITAÇÃO ═════════ */
 .quote{padding:clamp(5rem,10vw,8rem) 24px;text-align:center;color:#fff;background:
   radial-gradient(60% 80% at 50% 50%,rgba(255,255,255,.12),transparent 70%),
@@ -356,9 +324,6 @@ body.opened .cover__scroll{animation:fadeIn 1s 8s forwards}
 /* ═════════ REVELAÇÃO AO ROLAR ═════════ */
 .reveal{opacity:0;transform:translateY(36px);transition:opacity 1.2s var(--ease) var(--d,0s),transform 1.2s var(--ease) var(--d,0s)}
 .reveal.in{opacity:1;transform:none}
-.tl:nth-child(even).reveal{transform:translateX(-50px)}
-.tl:nth-child(odd).reveal{transform:translateX(50px)}
-.tl.reveal.in{transform:none}
 .divider.reveal{transform:scaleX(.3)}
 .divider.reveal.in{transform:none}
 
@@ -376,15 +341,6 @@ body.opened .cover__scroll{animation:fadeIn 1s 8s forwards}
   .nav__brand{position:relative;z-index:2}
 
   .count__grid{grid-template-columns:repeat(2,1fr)}
-  .timeline{padding-left:16px;padding-right:16px}
-  .timeline__line{left:43px}
-  .tl:nth-child(n){padding:0 0 0 76px}
-  .tl__icon{left:43px;width:46px;height:46px}
-  .tl__icon svg{width:20px;height:20px}
-  .tl__card{padding:1.5rem 1.4rem}
-  .tl__card::before{left:-8px!important;right:auto!important;border:1px solid rgba(200,182,226,.5)!important;border-right:0!important;border-top:0!important;top:2.1rem}
-  .tl:nth-child(n).reveal{transform:translateY(30px)}
-  .tl.reveal.in{transform:none}
 
   .gallery__grid{grid-template-columns:1fr;grid-template-areas:"main" "side" "wide";gap:2.6rem}
   .ph--side{margin-bottom:0}

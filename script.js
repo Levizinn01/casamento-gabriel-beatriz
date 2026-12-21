@@ -2,7 +2,7 @@
   'use strict';
 
   const WHATSAPP = '5575992438439';                                   // (75) 99243-8439, com DDI 55
-  const TARGET = new Date('2027-07-17T16:00:00-03:00').getTime();     // 16h, horário de Brasília (UTC-3)
+  const TARGET = new Date('2027-07-17T19:00:00-03:00').getTime();     // 19h, horário de Brasília (UTC-3)
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -105,8 +105,6 @@
   /* ── Rolagem: menu, progresso, linha do tempo, parallax ── */
   const cover = $('#capa');
   const progress = $('#progress');
-  const timeline = $('#timeline');
-  const fill = $('#timelineFill');
   const parallaxImgs = $$('[data-parallax]');
   const navLinks = $$('.nav__links a');
   const sections = navLinks.map(a => document.querySelector(a.getAttribute('href')));
@@ -115,10 +113,6 @@
     nav.classList.toggle('is-solid', y > cover.offsetHeight - 90);
     const max = document.documentElement.scrollHeight - vh;
     progress.style.transform = `scaleX(${max > 0 ? y / max : 0})`;
-
-    const r = timeline.getBoundingClientRect();
-    const p = Math.min(1, Math.max(0, (vh * .65 - r.top) / r.height));
-    fill.style.transform = `scaleY(${p})`;
 
     let active = -1;
     sections.forEach((s, i) => { if (s && s.getBoundingClientRect().top < vh * .4) active = i; });
@@ -208,7 +202,7 @@
 
     const vai = presenca === 'sim';
     let texto = vai
-      ? `Olá, Gabriel & Beatriz! 💜\nAqui é *${nome}* e confirmo minha presença no casamento de vocês, no dia 17/07/2027 às 16h.`
+      ? `Olá, Gabriel & Beatriz! 💜\nAqui é *${nome}* e confirmo minha presença no casamento de vocês, no dia 17/07/2027 às 19h.`
       : `Olá, Gabriel & Beatriz! 💜\nAqui é *${nome}*. Infelizmente não poderei comparecer ao casamento no dia 17/07/2027, mas desejo muitas felicidades a vocês.`;
     if (mensagem) texto += `\n\nMensagem: ${mensagem}`;
     waBtn.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto)}`;

@@ -7,6 +7,3 @@ Coloque as fotos na pasta `img/` com estes nomes:
 - `beijo.jpg` (capa e destaque da galeria)
 - `maos-dadas.jpg`
 - `cachoeira.jpg`
-
-## Editar a história
-No `index.html`, procure a seção `timeline` e troque data, título e texto de cada marco.
